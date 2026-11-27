@@ -1,0 +1,28 @@
+# Build output (from the Makefile)
+/build/
+/app
+
+# Stray compiler output, e.g. from compiling by hand outside the Makefile
+*.o
+*.d
+a.out
+
+# Core dumps
+core
+core.*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*~
+
+# clangd language server
+.cache/
+compile_commands.json
+
+# Submission archive
+*.zip
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
