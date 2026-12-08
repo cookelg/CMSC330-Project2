@@ -8,16 +8,19 @@
 #include <string>
 #include <vector>
 
-// This file contains the class definition of the SymbolTable class. The symbol table is represented
-// with a vector (list) of type Symbol which is a pair consisting of a variable and its associated value.
-// The body of its functions are defined in symboltable.cpp. 
+// This file contains the class definition of the SymbolTable class. The symbol
+// table is represented with a vector (list) of type Symbol which is a pair
+// consisting of a variable and its associated value. The body of its functions
+// are defined in symboltable.cpp.
 
 class SymbolTable {
-public:
+  public:
     SymbolTable() {}
     void insert(std::string variable, double value);
     double lookUp(std::string variable) const;
-private:
+    void clearElements();
+
+  private:
     struct Symbol {
         Symbol(std::string variable, double value) {
             this->variable = variable;
@@ -28,5 +31,3 @@ private:
     };
     std::vector<Symbol> elements;
 };
-
-
