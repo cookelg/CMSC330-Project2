@@ -1,3 +1,9 @@
+// Lawrence Cooke
+// 7 December 2026
+// CMSC330 Project 2
+// Description: The static function of SubExpression was modified to parse all
+// unary, binary, ternary, and quaternary expressions.
+//
 // CMSC 330 Advanced Programming Languages
 // Project 2 Skeleton
 // UMGC CITE
@@ -52,7 +58,8 @@ Expression *SubExpression::parse(stringstream &in) {
     switch (operation) {
     case '~':
         in >> ws;
-        in >> paren;
+        if (in.peek() == ')')
+            in >> paren;
         return new Unary(left);
     case '+':
         in >> ws;
@@ -118,62 +125,3 @@ Expression *SubExpression::parse(stringstream &in) {
     }
     return 0;
 }
-
-// Expression *SubExpression::parse(stringstream &in) {
-//     Expression *left;
-//     Expression *right;
-//     char operation, paren;
-//
-//     left = Operand::parse(in);
-//     in >> operation;
-//     right = Operand::parse(in);
-//     in >> paren;
-//     switch (operation) {
-//     case '+':
-//         return new Plus(left, right);
-//     case '-':
-//         return new Minus(left, right);
-//     }
-//     return 0;
-// }
-
-// SubExpression::SubExpression(Expression *expressions) {
-//     this->expressions = expressions;
-// }
-//
-// Expression *SubExpression::parse(stringstream &in) {
-//     Expression *expressions;
-//     char operation, paren;
-//
-//     if (isalnum(in.peek())) {
-//         expressions = Operand::parse(in);
-//         in >> paren;
-//     } else {
-//         expressions = SubExpression::parse(in);
-//         in >> paren;
-//     }
-//
-//     switch (in.peek()) {
-//     case '~':
-//         return new UnaryExpression(expressions);
-//         break;
-//     case '+':
-//     case '-':
-//     case '*':
-//     case '/':
-//     case '^':
-//     case '<':
-//     case '>':
-//     case '&':
-//         expressions = BinaryExpression::parse(in);
-//         break;
-//     case '?':
-//         expressions = TernaryExpression::parse(in);
-//         break;
-//     case '#':
-//         expressions = QuaternaryExpression::parse(in);
-//         break;
-//     }
-//
-//     return expressions;
-// }

@@ -1,3 +1,11 @@
+// Lawrence Cooke
+// 7 December 2026
+// CMSC330 Project 2
+// Description: SymbolTable modified to throw a DuplicateVar exception if an
+// existing variable with the same Symbol.variable already exists in the
+// vector<Symbol>. Throws an UninitializedVar exception if the variable name
+// string does not match any Symbol.variable in the vector<Symbol>.
+//
 // CMSC 330 Advanced Programming Languages
 // Project 2 Skeleton
 // UMGC CITE

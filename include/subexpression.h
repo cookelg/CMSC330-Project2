@@ -22,12 +22,3 @@ class SubExpression : public Expression {
     Expression *left;
     Expression *right;
 };
-//
-// class SubExpression : public Expression {
-//   public:
-//     SubExpression(Expression *expressions);
-//     static Expression *parse(std::stringstream &in);
-//
-//   protected:
-//     Expression *expressions;
-// };

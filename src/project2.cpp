@@ -1,3 +1,10 @@
+// Lawrence Cooke
+// 7 December 2026
+// CMSC330 Project 2
+// Description: The main function was modified so that the global the
+// instantiated symbolTable calls  its clear() function so that each iteration
+// of the loop has a fresh variable map.
+//
 // CMSC 330 Advanced Programming Languages
 // Project 2 Skeleton
 // UMGC CITE

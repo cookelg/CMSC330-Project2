@@ -1,3 +1,9 @@
+// Lawrence Cooke
+// 7 December 2026
+// CMSC330 Project 2
+// Description: This header file was modified to add the void clearElements()
+// function which will clear this->elements.
+//
 // CMSC 330 Advanced Programming Languages
 // Project 2 Skeleton
 // UMGC CITE
