@@ -49,6 +49,10 @@ Expression *SubExpression::parse(stringstream &in) {
 
     left = Operand::parse(in);
 
+    if (in.peek() == ')') {
+        in >> paren;
+    }
+
     if (in.peek() == ',') {
         return new ExpressionNoOperator(left);
     }
@@ -58,8 +62,9 @@ Expression *SubExpression::parse(stringstream &in) {
     switch (operation) {
     case '~':
         in >> ws;
-        if (in.peek() == ')')
+        if (in.peek() == ')') {
             in >> paren;
+        }
         return new Unary(left);
     case '+':
         in >> ws;

@@ -49,6 +49,8 @@ int main() {
         if (!fin)
             break;
         stringstream in(line, ios_base::in);
+        if (in.peek() == '#')
+            continue;
         in >> paren;
         cout << line << " ";
         symbolTable.clearElements();
