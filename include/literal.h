@@ -3,6 +3,10 @@
 // UMGC CITE
 // Spring 2023
 
+#pragma once
+
+#include "operand.h"
+
 // This file contains the definition of the Literal class, whose representation consists of the value
 // of the literal. Because both of its functions are one line functions, they are implemented as inline 
 // functions. The constructor saves the value of the literal. Because this class is a subclass of Operand

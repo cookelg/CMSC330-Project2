@@ -3,6 +3,10 @@
 // UMGC CITE
 // Spring 2023
 
+#pragma once
+
+#include "subexpression.h"
+
 // This file contains the class definition of the Minus class, which is a subclass of SubExpression,
 // which in turn is a subclass of the Expression. Because both of its functions are one line functions, 
 // they are implemented as inline functions. Its constructor initializes the left and right subexpressions

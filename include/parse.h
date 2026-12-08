@@ -3,6 +3,11 @@
 // UMGC CITE
 // Spring 2023
 
+#pragma once
+
+#include <sstream>
+#include <string>
+
 // This file contains the function prototype of the parseName function whose body is defined in parse.cpp.
 
-string parseName(stringstream& in);
+std::string parseName(std::stringstream& in);
